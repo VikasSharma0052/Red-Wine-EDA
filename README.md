@@ -60,7 +60,7 @@ The analysis included:
 
 The project includes the following visualizations:
 
-- Wine Quality Distribution
+- Wine Quality Distribution ![Heatmap Visualization](Images/Heatmap.png)
 - Correlation Heatmap
 - Alcohol Content by Wine Quality (Box Plot)
 
